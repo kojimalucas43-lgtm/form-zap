@@ -3,13 +3,17 @@
     margin: 5px;
     padding: 5px;
     box-sizing: border-box;
-    scroll-behavior: smooth;
 }
+
 body {
     font-family: "Roboto", sans-serif;
     color:  #ffffff;
     height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
 }
+
 label {
     color: #090909; 
     margin: 0;
@@ -29,6 +33,8 @@ input{
     justify-content: center;    
     display: flex;
     flex-direction: column;
+    align-items: center;
+
 }
 #topo{
     background-color: #228B22;
