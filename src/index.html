@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>form-zap</title>
+</head>
+    <body>
+        <nav class="zap">
+            <nav id="topo">
+                <img width="40px" src="../assets/icons/whatsapp.png" alt="Empresa" />
+                <h2>Empresa</h2>
+            </nav>
+            <nav id="menssagem">
+                <p>Olá! Insira seus dados para ser direcionado para o whatsapp:</p>
+            </nav>
+            <nav>
+                <label for="nome"><strong>Seu nome: </strong></label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="email"><strong>Seu e-mail:</strong></label>
+                <input type="text" id="email" placeholder="exemplo@gmail.com">
+
+                <label for="numero"><strong>Seu e-mail: </strong></label>
+                <input type="text" id="numero" placeholder="+55 (88) 98888  -8888">
+
+                <button onclick="enviar()">Ir para o Whatsapp</button>
+                
+            </nav>
+        </nav>
+
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,60 @@
+
+* {
+    margin: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    color:  #ffffff;
+    height: 100vh;
+}
+label {
+    color: #090909; 
+    margin: 0;
+}
+input{
+    height: 35px;
+    width: 310px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 4px;
+    border: none;
+}
+.zap{
+    width: 350px;
+    background-color: #f3e4e4;
+    justify-content: center;    
+    display: flex;
+    flex-direction: column;
+}
+#topo{
+    background-color: #228B22;
+    align-items: center;
+    display: flex;
+    border-radius: 4px;
+    width: 100%;
+    margin: 0;
+}
+#menssagem{
+    background-color:  #ffffff;
+    color: #090909;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 7px;
+    text-align: center;
+}
+button{
+    background-color: #228B22;
+    color:  #ffffff;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 35px;
+    width: 310px;
+    border-radius: 4px;
+    border: none;
+}
